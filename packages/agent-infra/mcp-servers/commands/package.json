@@ -39,13 +39,13 @@
   },
   "dependencies": {
     "mcp-http-server": "workspace:*",
-    "@modelcontextprotocol/sdk": "~1.15.1"
+    "@modelcontextprotocol/sdk": "~1.32.0"
   },
   "devDependencies": {
     "commander": "^13.1.0",
     "tsx": "^4.19.3",
     "@rslib/core": "0.10.0",
-    "zod": "^3.23.8",
+    "zod": "^4.6.6",
     "shx": "^0.3.4",
     "vitest": "^3.0.7",
     "@types/node": "^20.11.24",
